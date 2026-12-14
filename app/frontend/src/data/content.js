@@ -252,7 +252,7 @@ export const STORY = [
     title: "My Future",
     preview: "A short story on where I want to go next — AI research, AGI, computational neuroscience, and building things that actually matter.",
     text: [
-      "To talk about my near future, I don't have too much that I am planning out. I want to take life as it comes at me and to make each day count(go ahead, plagiarize me for stealing the quote from James Cameron). I would want to keep working for the next couple years and gain as much experience and learn as much as I can. Hopefully travel to new places a bit, improve my fitness from all the gym, and save up as much as possible.",
+      "To talk about my near future, I don't have too much that I am planning out. I want to take life as it comes at me and to make each day count(pls, I am not trying to plagiarize James Cameron). I would want to keep working for the next couple years and gain as much experience and learn as much as I can. Hopefully travel to new places a bit, improve my fitness from all the gym, and save up as much as possible.",
       "After a while though, I definitely want to pivot to a more research oriented career. Probably go abroad for higher studies and get deep into AI and Neuroscience research. Maybe even get a Phd in the long run.",
     ],
   },
