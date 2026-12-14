@@ -14,8 +14,8 @@ const Intro = () => (
   <section className="container-x text-center">
     <PageTitle testId="about-title" lines={["Here's a glimpse into", "my life..."]} />
     <Reveal delay={1} className="mt-10 max-w-4xl mx-auto space-y-5 text-lg md:text-xl text-ink leading-relaxed">
-      <p>When I was first thinking about what to include in this section, I couldn't really decide on what to say and what not to say. It was really quiet a challenge trying to make a nice structure in which to include all the things I originally wanted to write, and writing this page in general felt like I was taking an HR interview of myself.</p>
-      <p>But to truly get my point across, I wanted to not just talk about my life story and my technical know-how. I wanted to talk about my philosophy as a person, what drives me and also a few of my hobbies because why not.</p>
+      <p>When I was first thinking about what to include in this section, I couldn't really decide on what to say and what not to say. It really was quiet a challenge trying to make a nice structure in which to include all the things I originally wanted to write, and writing this page in general felt like I was taking an HR interview of myself.</p>
+      <p>But to truly get my point across, I did not want to just talk about my life story and my technical know-how. I wanted to talk about my philosophy as a person, what drives me and also a few of my hobbies because why not.</p>
       <p className="text-fg">Anyways, I tried my best, so here goes &rarr;</p>
     </Reveal>
   </section>

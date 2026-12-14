@@ -30,15 +30,15 @@ export const HeresMe = () => (
         <TiltPhoto src="/img/haneeth.png" alt="Haneeth Raja" />
       </Reveal>
       <div className="space-y-6 text-lg md:text-xl leading-relaxed text-ink">
-        <Reveal>I am a fourth year CSE-DS student from Manipal Institute of Technology, Bengaluru who is currently interning at Archer IRM as a Data Scientist. I am originally from Visakhapatnam, Andhra Pradesh. A beautiful seaside city, but I have lived in plenty of places around and outside India.</Reveal>
-        <Reveal delay={0.05}>I did not make this site to be just another boring random tech portfolio with my resume, projects, experience and be done with it.</Reveal>
+        <Reveal>I am a CSE-DS senior from Manipal Institute of Technology Bengaluru, who is currently interning at ArcherIRM as a Data Scientist. I am originally from Visakhapatnam, a beautiful sea-side city in Andhra Pradesh, but I've called quite a few places home over the years. Both in India and beyond.</Reveal>
+        <Reveal delay={0.05}>There's a lot more to a person than the things they build or the work they do. I did not make this site to be just another boring random tech portfolio with my resume, projects, experience and be done with it.</Reveal>
         <Reveal delay={0.1}>
           <span className="font-display font-bold text-fg text-xl md:text-2xl leading-snug block">
-            I wanted this site to be a place that gives you a glimpse into my life, into who I am and what I stand for.
+            I wanted this space to be a place that gives you a glimpse into my life, into who I am and what I stand for.
           </span>
         </Reveal>
-        <Reveal delay={0.15}>If you want to get to know more about my life, hobbies and my philosophy. Go ahead and visit the page <L to="/about" id="inline-link-about">About Me.</L></Reveal>
-        <Reveal delay={0.2}>However, if you are here strictly for work purposes and want to see what I do, you can visit <L to="/work" id="inline-link-work">Work</L> or view my <L to="/projects" id="inline-link-projects">Projects.</L></Reveal>
+        <Reveal delay={0.15}>If you're curious about the person behind the screen, you can find a little more about my life, hobbies and my philosophy over on <L to="/about" id="inline-link-about">About Me.</L></Reveal>
+        <Reveal delay={0.2}>However, if you are here strictly for work purposes and want to see what I do, feel free to wander over to <L to="/work" id="inline-link-work">Work</L> or have a look at some of my <L to="/projects" id="inline-link-projects">Projects.</L></Reveal>
       </div>
     </div>
   </section>

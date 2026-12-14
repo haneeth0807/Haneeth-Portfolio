@@ -34,7 +34,7 @@ export const HomeHero = () => {
         </h1>
         <motion.div {...fade(1.3)} className="mt-8 max-w-xl space-y-2 text-base md:text-lg text-ink leading-relaxed">
           <p>My name is Haneeth Raja. Just a random Comp Sci student who loves all things tech.</p>
-          <p className="text-dim">This is yet another landing page in the wide web, but one that talks about my story, takes you through my professional journey and contains parts of me.</p>
+          <p className="text-dim">This little corner of the internet is where I put some of my ideas, share what I've been working on, and document a journey that's still very much unfolding. Have a look around, I'm glad you're here!</p>
         </motion.div>
         <motion.div {...fade(1.45)} className="mt-10 flex flex-wrap items-center gap-4">
           <Link to="/work" data-testid="hero-view-work-button" className="group inline-flex items-center gap-2 rounded-full bg-fg px-6 py-3 text-canvas font-semibold transition-transform duration-300 hover:scale-[1.04] active:scale-95">

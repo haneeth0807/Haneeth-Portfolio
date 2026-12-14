@@ -32,7 +32,7 @@ export const Bento = () => (
       <Tile icon={Sparkles} label="Currently learning" testId="bento-learning" delay={0}>
         <div>
           <p className="font-display font-bold text-2xl text-fg leading-tight">Computational Neuroscience</p>
-          <p className="mt-2 text-dim">How brains compute — and what that means for building AGI.</p>
+          <p className="mt-2 text-dim">How brains compute and what that means for building AGI.</p>
         </div>
       </Tile>
       <Tile icon={MapPin} label="Local time · Bengaluru" testId="bento-clock" delay={0.1}>

@@ -4,11 +4,11 @@ export const ME_MAP = [
     label: "Music",
     tagline: "The soundtrack to basically everything I do.",
     why: [
-      "I love listening to all kinds of songs, literally depends on my mood and I can go from old english songs to hip hop and rap to hindi songs to pop songs to old hindi classics to british drill rap to rnb, etc. I listen to a wide array of music.",
+      "I love listening to all kinds of songs. It all depends on my mood and I can go from old english songs to hip hop and rap to hindi songs to pop songs to old hindi classics to british drill rap to rnb, etc. I listen to a wide array of music.",
       "If you were to ask overall my favourite band/artist is Imagine Dragons. I also like bryan adams, ed sheeran, alec benjamin, kendrik lamar, radiohead, maroon 5, the weeknd, etc. ",
     ],
     items: [
-      { name: "Imagine Dragons", note: "The undisputed favourite no further questions. Sooooo many unknown amazing songs." },
+      { name: "Imagine Dragons", note: "The undisputed favourite no further questions. Sooooo many underrated amazing songs." },
       { name: "Bryan Adams", note: "Proof that some songs are simply immune to ageing." },
       { name: "Ed Sheeran & Alec Benjamin", note: "For when the lyrics need to do some heavy lifting." },
       { name: "Go-to playlist", note: "Literally anything." },
@@ -19,14 +19,14 @@ export const ME_MAP = [
     label: "Books",
     tagline: "Real life is fine. But have you tried magic and dragons?",
     why: [
-      "Ouuu this is a good one. I LOVE Fiction books. especially fantasy. I am a humungous Harry Potter fan and Ive read all the HP books atleast 20 times each. I also started reading A song of Ice and Fire recently and I am loving it.",
+      "Ouuu this is a good one. I LOVE Fiction books. especially fantasy. I am a humungous Harry Potter fan and I've read all the HP books atleast 20 times each. I also started reading A song of Ice and Fire recently and I am loving it.",
       "I also loved reading books as a child, Ive read so many books of geronimo stilton, goosebumps, wimpy kid, secret seven, sherlock holmes, famous five, etc. I also loved reading the 'horrible' book series'- horrible science, horrible geography, horrible history, etc books that teach you stuff in such a fun way..",
     ],
     items: [
       { name: "The Harry Potter Series", note: "20+ rereads and it is still magical everytime." },
-      { name: "A Song of Ice and Fire", note: "The show was so good that I started reading the books and the world is even better." },
+      { name: "A Song of Ice and Fire", note: "The show was so good that I started reading the books and its even better." },
       { name: "The Geronimo Stilton Era", note: "Shaped my english comprehension as a kid. Was such an amazing way of storytelling." },
-      { name: "More recent reading", note: "I have also started reading productivity books like atomic habits and classics like great gatsby, great expectations, 1984, to kill a mockingbird, etc. All are amazing." },
+      { name: "More recent reading", note: "I have also started reading productivity books like atomic habits and classics like great gatsby, great expectations, 1984, to kill a mockingbird, etc. All of them are so amazing." },
     ],
   },
   {
@@ -34,7 +34,7 @@ export const ME_MAP = [
     label: "Movies & Shows",
     tagline: "Stories I keep coming back to.",
     why: [
-      "I LOVEEE watching all kinds of movies and shows and series'. I am a very big MCU fan and also ive watched most of the famous and classic english movies. I love when movies try something new and interesting. I love thrillers and also sometimes watch romcoms.I also loveee sitcoms- Brooklyn99, Modern Family, Big Bang Theory, Young Sheldon, Malcolm in the Middle. All bangers. Some underrated movie picks of mine  would be Predestination and Ready Player One. I love them both so much. Predestination is a proper mindfuck movie and I love rpo because it is my dream, as I love all things pop culture and it was such a great premise and story, the book was amazing too.",
+      "I LOVEEE watching all kinds of movies and shows and series'. I am a very big MCU fan and also ive watched most of the famous and classic english movies. I love when movies try something new and interesting. I love thrillers and also sometimes watch romcoms.I also loveee sitcoms- Brooklyn99, Modern Family, Big Bang Theory, Young Sheldon, Malcolm in the Middle. All bangers. Some underrated movie picks of mine  would be Predestination and Ready Player One(now, dont go nerdy on me and say these are pretty famous. Only people who are into movies know these, most people do not.). I love them both so much. Predestination is a proper mindfuck movie and I love rpo because it is literally my dream, as someone who loves all things pop culture and it was such a great premise and story, the book was amazing too.",
     ],
     items: [
       { name: "Favourite Movie - Shutter Island", note: "My all time favourite. Go in knowing as little as possible. The suspense, the background music, the cinematography and the twist. Perfection." },
@@ -49,12 +49,12 @@ export const ME_MAP = [
     tagline: "Where I've been, and where I've grown.",
     why: [
       "I have stayed in so many places and travelled to so many places. I obviously love NYC a lot as even though I only stayed there for a couple days, I had the time of my life.",
-      "However if I consider the places Ive lived in, Mumbai and Nairobi were both amazing. Nairobi has amazing places to visit and the weather is the absolute best. Also the indian community there is so nice, the events conducted, etc. Also the schools and curriculum there are so so so much better than in India. But I also loved mumbai a lot. I made amazing friends there, everything is so accessible and easy, the people are amazing, the food is amazing, the city has a soul to it. They don't say 'Bombay meri jaan' for nothing.",
+      "However if I consider the places I've lived in, Mumbai and Nairobi were both my favourite. Nairobi has amazing places to visit and the weather is the absolute best. Also the indian community there is so nice, the events conducted, etc. Also the schools and curriculum there are so so so much better than in India. But I also loved mumbai a lot. I made amazing friends there, everything is so accessible and easy, the people are amazing, the food is amazing, the city has a soul to it. They don't say 'Bombay meri jaan' for nothing.",
     ],
     items: [
       {name: "Nairobi", note:"Beautiful weather, amazing community, great schools, and some of my most formative nostalgic memories."},
       { name: "Mumbai", note: "The people, the food, the friends, the chaos. A city with a heartbeat of its own." },
-      { name: "Bangalore", note: "I don't really have to say much except 'Manipal'." },
+      { name: "Bangalore", note: "Lived here twice in my life. College was the best but the traffic is a nightmare " },
       { name: "Dream destination- Italy", note: "Love the cuisine, the places and the vibe. Relly wanna go there and experience it in person one day." },
     ],
   },
@@ -68,7 +68,7 @@ export const ME_MAP = [
     ],
     items: [
       { name: "Role Model- Cristiano Ronaldo", note: "To those who understand, theres nothing I need to say. To those who can't, theres nothing I can say." },
-      { name: "Family and Friends", note: "Nothing I say can be enough." },
+      { name: "Family and Friends", note: "I don't even know what to say. I am just so very grateful." },
     ],
   },
   {
@@ -95,7 +95,7 @@ export const ME_MAP = [
     items: [
       { name: "Pop Culture", note: "Movies, shows, fictional universes, fan theories, and why a particular character deserved better." },
       { name: "Sports", note: "Playing them, watching them, debating them. I can probably make time for all three." },
-      { name: "History & Geopolitics", note: "You better not start talking about the Greeks or Modi." },
+      { name: "History & Geopolitics", note: "You better not start talking about the Greeks or about Modi." },
       { name: "Science & Geography", note: "The world is a fascinating place, and I have an unreasonable number of questions about it." },
     ],
   },
@@ -119,7 +119,7 @@ export const ME_MAP = [
     label: "Hobbies & Sports",
     tagline: "What I do when I'm not staring at a screen.",
     why: [
-      "I LOVEEEEEE SPORTS WITH ALL MY LIFE. When I was in Nairobi it was such a great opportunity as the sports culture in the schools there is amazing. The schools there played multiple sports seasons across the year and had inter school matches, tournaments and competitions. I was the captain of my school team in Cricket, Hockey and Rugby. I wasn't that good in football at that time, but later on over the years, I have become even better in football and it became my favourite sport. I also play badminton from time to time and do athletics- marathons, short distance running and Ive even won medals in javelin and swimming. I am a naturally athletic person and sports come very easy to me, I can pick up a new sport very fast and get good at it. I am the type of guy you can call to play any sport and Ill love it.",
+      "I LOVEEEEEE SPORTS WITH ALL MY LIFE. When I was in Nairobi it was such a great opportunity as the sports culture in the schools there is amazing. The schools there played multiple sports seasons across the year and had inter school matches, tournaments and competitions. I was the captain of my school team in Cricket, Hockey and Rugby. I wasn't that good in football at that time, but later on over the years, I have become even better in football and it became my favourite sport. I also play badminton from time to time and do athletics- marathons, short distance running and Ive even won medals in javelin and swimming. I am a naturally athletic person and sports come very easy to me, I can pick up a new sport very fast and get good at it. I am the type of guy you can call to play any sport and I'll love it.",
       "Coming to hobbies outside of sports, I used to do a lot of art as a kid, I was decently good at pencil art as my mom is an amazing artist and she taught me. I also used to watch youtube and do all kinds of crafts and build stuff with cardboard. Nowadays, I just try to learn anything I can. I am trying to get into learning music and instruments. I am learning new languages and ofcourse I also watch movies and shows and read books as a hobby.",
     ],
     items: [
@@ -219,13 +219,13 @@ export const CURRENT_PROJECTS = [
   {
     type: "AI / Agents · In progress",
     title: "Pokemon Agents",
-    desc: "Since AI Agents are becoming 'the thing' and I am into pokemon, I decided I will try to build AI agents that can play the pokemon games and maybe the TCG too.(Reinforcement Learning go brrrr)",
+    desc: "Since AI Agents are becoming 'the thing' AND I am very into pokemon, I decided I will try to build AI agents that can play the pokemon games and maybe the TCG too.(Reinforcement Learning go brrrr)",
     img: "/img/pokemon.jpg",
   },
   {
     type: "Research · In progress",
     title: "Journal paper on how you can use Brain inspired architecture to improve LLM reasoning",
-    desc: "Since I am big into learning Computational Neuroscience and Cognitive Computing, For my Honors thesis, I am researching on how you can use a brain inspired architecture to imporve Chain of thought reasoning in LLMs",
+    desc: "Since I am big into learning Computational Neuroscience and Cognitive Computing, For my Honors thesis, I am researching on how you can use a brain inspired architecture to improve chain of thought reasoning in LLMs",
     img: "/img/brain.jpg",
   },
 ];
@@ -235,9 +235,9 @@ export const STORY = [
     title: "My Past",
     preview: "A short story on where it all started — the places I grew up in, the first time I opened a terminal, and the curiosity that got me here.",
     text: [
-      "Well to talk about my past, my childhood was far from normal. My dad had a transferable job so I travelled my fair bit and lived in many different places - Visakhapatnam, Bangalore, Nairobi, Mumbai, etc. Moving to and living in so many different places and going to about 8 different schools over the years, making so many different friends and moving away from them, meeting so many different types of people from different backgrounds and different cultures really gives me a unique insight on the world around us. All this really taught me alot about people and living.  ",
-      "To speak more about me coming into tech, I initially did not want to. Like many boys when they were kids, I wanted to grow up to be a professional athlete (I was really good too, captained my school team in 3 different sports - cricket, hockey and rugby. Also was very good at football and athletics.) But ended up growing out of sports after moving back to india as there are no opportunities. I also had a small phase of wanting to be a pilot too.",
-      "But I guess at the end of the day, I just became very curious about STEM as a whole. I always wanted to learn all the latest technologies and try to stay up to date with scientific discoveries and theoretical sciences. I figured egineering would give me an opportunity to learn practical applications of all these things I am interested in, and Comp Sci came as the main option because Technology fascinates me. It is always a wonder how the entire world and all the communication, media, advancements in every field are just a bunch of 1s and 0s optimized in such complex ways and running on such amazinf hardware structures. So ig that motivated me to get into tech and now, here I am! "
+      "Well to talk about my past, my childhood was far from normal. My dad had a transferable job so I travelled my fair bit and lived in many different places - Visakhapatnam, Bangalore, Nairobi, Mumbai, etc. Moving to and living in so many different places, going to about 8 different schools over the years, making so many different friends and moving away from them, meeting so many different types of people from different backgrounds and different cultures and other experiences like that really gives me a unique insight into the world around us. All of this taught me alot about people and about living.  ",
+      "To tell you more about me coming into tech, I initially did not want to. Like many boys when they were kids, I wanted to grow up to be a professional athlete (I was really good too, captained my school team in 3 different sports - cricket, hockey and rugby. Also was very good at football and athletics.) But ended up growing out of sports after moving back to india as there are no opportunities nor encouragement(Let me have my excuses 😭.). I also had a small phase of wanting to be a pilot too.",
+      "But I guess at the end of the day, I just became very curious about STEM as a whole. I always wanted to learn all the latest technologies and try to stay up to date with scientific discoveries and theoretical sciences. I figured egineering would give me an opportunity to learn practical applications of all these things I am interested in, and Comp Sci came out as the main option because Technology fascinates me. It is always a wonder how the entire world and all of communication, media, advancements in every field are just a bunch of 1s and 0s optimized in such complex ways and running on such amazing hardware structures. So ig that motivated me to get into tech and now, here I am! "
     ],
   },
   {
@@ -245,15 +245,15 @@ export const STORY = [
     preview: "A short story on how my present is, what I am currently upto, how my mindset is right now, and what I am focusing on right now.",
     text: [
       "Coming to my present, I am as of now in my senior year of college, interning at ArcherIRM as a Data Scientist and trying my best to learn as much as I can. I tried my best to live the complete college experience over the past 3 years. Made many many friends, went out a lot, played sports, studied and maintained a decent gpa, built projects, learnt a lot, participated in sooooo many events, helped conduct even more events, been part of many club commitees and even my college's pcom. ",
-      "I am now at a phase in life where rather than focusing too much and worrying about what will happen in the future, I am trying to focus on a day to day basis. Trying to improve myself a bit everyday. Keep learning new stuff, read books, go to the gym everyday, go on runs and improve my stamina and health, try to eat better, try to do my best at work and try to enjoy and go ou ton weekend too. I am just hoping that doing the little things consistently everyday will payoff in the future.",
+      "I am now at a phase in life where rather than focusing too much and worrying about what will happen in the future, I am trying to focus on a day to day basis. Trying to improve myself a bit everyday. Keep learning new stuff, read books, go to the gym everyday, go on runs and improve my stamina and health, try to eat better, try to do my best at work and try to enjoy and go out on weekends too. I am just hoping that doing the little things consistently everyday will payoff in the future.",
     ],
   },
   {
     title: "My Future",
     preview: "A short story on where I want to go next — AI research, AGI, computational neuroscience, and building things that actually matter.",
     text: [
-      "To talk about my near future, I don't have too much that I am hoping for. I would want to keep working for the next couple years and gain as much experience and learn as much as I can, hopefully travel to new places a bit, improve my fitness from all the gym, and save up as much as possible.",
-      "After a while though, I definately want to pivot to a more research oriented career. Probably go abroad for higher studies and get deep into AI and Neuroscience research. Maybe even get a Phd in the long run.",
+      "To talk about my near future, I don't have too much that I am planning out. I want to take life as it comes at me and to make each day count(go ahead, plagiarize me for stealing the quote from James Cameron). I would want to keep working for the next couple years and gain as much experience and learn as much as I can. Hopefully travel to new places a bit, improve my fitness from all the gym, and save up as much as possible.",
+      "After a while though, I definitely want to pivot to a more research oriented career. Probably go abroad for higher studies and get deep into AI and Neuroscience research. Maybe even get a Phd in the long run.",
     ],
   },
 ];
@@ -303,7 +303,7 @@ export const EXPERIENCE = [
     role: "Content Creation Intern",
     org: "Internloom",
     date: "Nov 2024 - Feb 2025",
-    desc: "Helped a startup grow smarter — from how they priced themselves to how they showed up online.",
+    desc: "Helped a startup grow smarter. From how they priced themselves to how they showed up online.",
     tags: ["Content storytelling", "Brand communication", "Strategic thinking"],
   },
   {
@@ -331,7 +331,7 @@ export const EXPERIENCE = [
 
 export const EDUCATION = [
   { degree: "CBSE - PCM with CS", org: "Narayana Junior College, Mumbai", date: "Aug 2021 - May 2023", note: "86% avg in 12th boards" },
-  { degree: "B Tech (Hons) - Computer Science Engineering (Specialization in Data Science)", org: "Manipal Institute of Technology, Bengaluru", date: "Jul 2023 - Current", note: "CGPA: 8.61" },
+  { degree: "B Tech (Hons) - Computer Science Engineering (Specialization in Data Science)", org: "Manipal Institute of Technology, Bengaluru", date: "Jul 2023 - Current", note: "CGPA: 8.75" },
 ];
 
 export const PROJECTS = [
