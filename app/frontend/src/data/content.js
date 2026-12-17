@@ -157,13 +157,13 @@ export const ME_MAP = [
 
 export const NOW = {
   reading: "A Clash of Kings — George RR Martin",
-  listening: "Prolly some old English songs from the 70s and 80s",
+  listening: "Feeling a bit of Dreamy Pop lately",
   obsessed: "Becoming a POLYMATH. I wanna be good at everything!",
-  learning: "Systems design & Cognitive computing",
+  learning: "Systems design & Linux",
   thinking: "What makes something genuinely useful vs. just impressive",
   trying: "Build in public more consistently and try to improve a small amount everyday",
   avoiding: "Starting another side project before finishing the last one",
-  updated: "October 2026",
+  updated: "December 2026",
 };
 
 export const GALLERY = [
@@ -288,11 +288,11 @@ export const SIDE_PROJECTS = [
 ];
 
 export const STATS = [
-  { value: 3, suffix: "+", label: "Years in experience" },
+  { value: 3, suffix: "+", label: "Years in tech experience" },
   { value: 39, label: "Certifications" },
   { value: 11, label: "Projects built" },
   { value: 2, label: "Research Publications" },
-  { value: 16, label: "Months of internship experience" },
+  { value: 19, label: "Months of internship experience" },
   { value: 8, label: "Student leadership / club committee positions" },
   { value: 3, label: "Times Hackathon finalists" },
   { value: null, label: "Curiosity" },
