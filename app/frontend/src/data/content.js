@@ -207,11 +207,11 @@ export const SOCIALS = {
 };
 
 export const MARQUEE = [
-  "Curious by default",
   "Jack of all trades",
   "AI & Machine Learning",
-  "Full-stack builder",
   "Wannabe Polymath",
+  "Full-stack builder",
+  "Curious by default",
   "Documenting the progress",
 ];
 
@@ -370,4 +370,46 @@ export const PROJECTS = [
     outcome: "Built an LSTM-based anomaly detection system that learns normal UAV sensor behavior without attack labels and detects spoofing through cross-sensor prediction errors. The system achieved up to 0.95 F1-score with precision above 0.98 and detected slow-drift attacks within 6–7 seconds.",
     tags: ["LSTM", "Anomaly Detection", "Sensor Fusion", "UAV Security", "GPS Spoofing"]
   }, 
+    {
+    title: "Hospital Handwash Compliance Monitor",
+    desc: "Computer vision system that monitors handwashing by medical staff, using a camera near the washbasin to detect the basin, hands and faces, identify the person and log each wash.",
+    problem: "Hospitals need to keep hand hygiene records, which often relies on staff such as infection prevention professionals manually tracking when and how handwashing happens.",
+    outcome: "Built a pipeline that identifies the person at the basin, detects the handwashing activity and records start time, end time, duration and a hygiene rating for each session.",
+    tags: ["Computer Vision", "Face Recognition", "Hand Detection", "Activity Monitoring", "Healthcare"]
+  },
+  {
+    title: "Self-Service Smart Dashboards for Terminal Operations",
+    desc: "Offline, AI-assisted dashboard platform for Honeywell Terminal Manager that lets operators explore their data in natural language using a locally hosted LLM. Built as a team for a Honeywell hackathon.",
+    problem: "Operators without SQL or dashboard-building skills depend on engineers for every custom request, which slows decisions and adds engineering overhead.",
+    outcome: "Delivered a Dockerized prototype with CSV upload, query handling and an AI chatbot running on Phi-3-mini through Ollama and FastAPI, with drag-and-drop dashboards in development.",
+    tags: ["React", "FastAPI", "Ollama", "Phi-3-mini", "Docker", "Local LLM"]
+  },
+  {
+    title: "Fake Review Detection System",
+    desc: "Machine learning system that separates genuine product reviews from computer-generated ones by combining TF-IDF text features with writing-style features.",
+    problem: "Fake reviews mislead buyers and give sellers an unfair advantage, and they are increasingly hard to spot manually.",
+    outcome: "Trained and compared Logistic Regression, Random Forest and XGBoost models. Random Forest reached about 93% accuracy and a 0.93 F1-score on test data.",
+    tags: ["NLP", "TF-IDF", "Random Forest", "XGBoost", "Feature Engineering"]
+  },
+  {
+    title: "Deal Hunter Bot",
+    desc: "Telegram bot that monitors Telegram channels and Reddit for loot deals and uses the Gemini API to match them against a personal wishlist.",
+    problem: "Good deals are scattered across noisy channels and can expire before you find the ones you actually want.",
+    outcome: "Built an automated two-stage pipeline that first filters for relevant deals, then validates them against wishlist descriptions, needs and budget, and sends a Telegram notification on a match.",
+    tags: ["Python", "Gemini API", "Telegram Bot", "Reddit", "Automation"]
+  },
+  {
+    title: "Virtual Air Guitar",
+    desc: "Gesture-controlled guitar played in front of a webcam, with one hand selecting chords and the other strumming up or down.",
+    problem: "Learning an instrument takes time and access to one, so I wanted a way to play using only a camera and hand gestures.",
+    outcome: "Built a playable virtual guitar with OpenCV and Pygame that turns hand gestures into chords and strums in real time.",
+    tags: ["Python", "OpenCV", "Pygame", "Gesture Recognition", "Music Tech"]
+  },
+  {
+    title: "Snoopy: Face Tracking Robot",
+    desc: "Small face-tracking robot driven by an Arduino Uno and two servo motors, giving it 180-degree horizontal and vertical movement.",
+    problem: "Explore how computer vision can drive physical motion, so a camera-detected face translates into a robot that follows you.",
+    outcome: "Built a working pan-tilt robot that tracks faces using Python, OpenCV and MediaPipe, as part of ElectroVista's project series.",
+    tags: ["Arduino", "Python", "OpenCV", "MediaPipe", "Robotics"]
+  },
 ];
