@@ -270,6 +270,77 @@ export const SKILLS = [
   "CS Fundamentals", "DBMS and SQL", "APIs", "AWS, GCP, IBM Cloud", "Data pipelines and modeling"
 ];
 
+export const BLOGS = [
+  {
+    section: "The Journal",
+    description: "Life updates, reflections, and the random thoughts I cannot stop thinking about. The unfiltered version of me.",
+    posts: [
+      {
+        slug: "journal-01",
+        title: "Placeholder Post Title",
+        date: "December 2026",
+        readTime: "3 min",
+        excerpt: "A short teaser line that makes you want to read the full thing.",
+        content: [
+          "Placeholder paragraph — write whatever this post is actually about. This is where the story starts.",
+          "Second paragraph. Add as many as you like. Each string in this array becomes its own paragraph.",
+        ],
+      },
+    ],
+  },
+  {
+    section: "The Engineer",
+    description: "Technical deep-dives, project breakdowns, and things I learned by breaking stuff.",
+    posts: [
+      {
+        slug: "engineer-01",
+        title: "Placeholder Technical Post",
+        date: "December 2026",
+        readTime: "5 min",
+        excerpt: "A quick summary of what this post covers technically.",
+        content: [
+          "Placeholder paragraph — explain the problem you were trying to solve, or the concept you are breaking down.",
+          "Second paragraph. Talk about the approach, the code, the mistakes, the fix.",
+        ],
+      },
+    ],
+  },
+  {
+    section: "The Pursuit",
+    description: "Career, growth, and the honest account of trying to figure it all out.",
+    posts: [
+      {
+        slug: "pursuit-01",
+        title: "Placeholder Career Post",
+        date: "December 2026",
+        readTime: "4 min",
+        excerpt: "Something you learned on the job, or a mindset shift worth writing about.",
+        content: [
+          "Placeholder paragraph — what happened, what you thought, what changed.",
+          "Second paragraph. The lesson, the takeaway, the thing you would tell yourself earlier.",
+        ],
+      },
+    ],
+  },
+  {
+    section: "The Curiosity Project",
+    description: "The rabbit holes I fell into and could not stop. Everything that makes me go — wait, really?",
+    posts: [
+      {
+        slug: "curiosity-01",
+        title: "Placeholder Curiosity Post",
+        date: "December 2026",
+        readTime: "6 min",
+        excerpt: "A random topic that sent you down a 3-hour spiral and you are not sorry.",
+        content: [
+          "Placeholder paragraph — what did you discover? Start with the hook.",
+          "Second paragraph. The interesting bit. The thing that made you want to tell someone immediately.",
+        ],
+      },
+    ],
+  },
+];
+
 export const SIDE_PROJECTS = [
   {
     title: "Spotify Podcast",
@@ -281,7 +352,8 @@ export const SIDE_PROJECTS = [
   {
     title: "Blog Posts",
     text: "Started this more recently. I realized that I actually have a knack for writing in a story-telling way, and its actually quiet fun to write. So why not start writing blogs? Mostly gonna be posting all my blogs on a page in this site. My IGCSE english is finally coming into some use Lmao.",
-    cta: "Blog coming soon",
+    cta: "Read the blog",
+    href: "/blog",
     kind: "blog",
   },
 ];

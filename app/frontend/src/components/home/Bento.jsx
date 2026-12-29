@@ -47,7 +47,7 @@ export const Bento = () => (
             <span key={i} className="eq-bar w-2 h-full rounded-full bg-accent" style={{ animationDelay: `${d}s` }} />
           ))}
         </div>
-        <Link to="/about" data-testid="bento-podcast-link" className="group flex items-center justify-between text-fg">
+        <Link to="/blog" data-testid="bento-blog-link" className="group flex items-center justify-between text-fg">
           <span className="font-display font-bold text-2xl leading-tight">My podcast &amp; blog</span>
           <ArrowUpRight className="w-6 h-6 transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1" />
         </Link>

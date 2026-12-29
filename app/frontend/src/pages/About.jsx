@@ -1,4 +1,5 @@
 import { Mic, PenLine, ArrowUpRight } from "lucide-react";
+import { Link } from "react-router-dom";
 import { Page } from "@/components/Page";
 import { PageTitle, Reveal } from "@/components/motion";
 import { GlowCard, SectionTitle } from "@/components/ui-kit";
@@ -46,10 +47,14 @@ const SideProjects = () => (
             <span className="w-14 h-14 grid place-items-center rounded-2xl border border-line/60 bg-pill/60 text-fg"><Icon className="w-6 h-6" /></span>
             <h3 className="mt-5 text-2xl font-semibold text-fg">{p.title}</h3>
             <p className="mt-4 text-dim leading-relaxed">{p.text}</p>
-            {p.href ? (
+            {p.href && p.href.startsWith("http") ? (
               <a href={p.href} target="_blank" rel="noreferrer" data-testid={`side-project-cta-${p.kind}`} className="mt-auto pt-8 inline-flex items-center gap-2 text-fg font-semibold hover:text-accent transition-colors duration-300">
                 {p.cta} <ArrowUpRight className="w-4 h-4" />
               </a>
+            ) : p.href ? (
+              <Link to={p.href} data-testid={`side-project-cta-${p.kind}`} className="mt-auto pt-8 inline-flex items-center gap-2 text-fg font-semibold hover:text-accent transition-colors duration-300">
+                {p.cta} <ArrowUpRight className="w-4 h-4" />
+              </Link>
             ) : (
               <span data-testid={`side-project-cta-${p.kind}`} className="mt-auto pt-8 inline-flex items-center gap-2 text-fg font-semibold text-dim">
                 {p.cta} <ArrowUpRight className="w-4 h-4" />

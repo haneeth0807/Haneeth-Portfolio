@@ -13,6 +13,7 @@ import About from "@/pages/About";
 import Work from "@/pages/Work";
 import Projects from "@/pages/Projects";
 import Contact from "@/pages/Contact";
+import Blog from "@/pages/Blog";
 
 const AnimatedRoutes = () => {
   const location = useLocation();
@@ -24,6 +25,7 @@ const AnimatedRoutes = () => {
         <Route path="/work" element={<Work />} />
         <Route path="/projects" element={<Projects />} />
         <Route path="/contact" element={<Contact />} />
+        <Route path="/blog" element={<Blog />} />
         <Route path="*" element={<Home />} />
       </Routes>
     </AnimatePresence>
