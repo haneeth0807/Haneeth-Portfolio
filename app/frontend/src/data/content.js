@@ -273,6 +273,7 @@ export const SKILLS = [
 export const BLOGS = [
   {
     section: "The Journal",
+    img: "/img/blog/journal.jpg",
     description: "Life updates, reflections, and the random thoughts I cannot stop thinking about. The unfiltered version of me.",
     posts: [
       {
@@ -290,6 +291,7 @@ export const BLOGS = [
   },
   {
     section: "The Engineer",
+    img: "/img/blog/engineer.jpg",
     description: "Technical deep-dives, project breakdowns, and things I learned by breaking stuff.",
     posts: [
       {
@@ -307,6 +309,7 @@ export const BLOGS = [
   },
   {
     section: "The Pursuit",
+    img: "/img/blog/pursuit.jpg",
     description: "Career, growth, and the honest account of trying to figure it all out.",
     posts: [
       {
@@ -324,6 +327,7 @@ export const BLOGS = [
   },
   {
     section: "The Curiosity Project",
+    img: "/img/blog/curiosity.jpg",
     description: "The rabbit holes I fell into and could not stop. Everything that makes me go — wait, really?",
     posts: [
       {
