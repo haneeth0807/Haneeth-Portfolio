@@ -211,7 +211,6 @@ export const MARQUEE = [
   "AI & Machine Learning",
   "Wannabe Polymath",
   "Full-stack builder",
-  "Curious by default",
   "Documenting the progress",
 ];
 
