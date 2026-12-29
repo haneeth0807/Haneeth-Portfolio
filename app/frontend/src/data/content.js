@@ -274,7 +274,7 @@ export const BLOGS = [
   {
     section: "The Journal",
     img: "/img/blog/journal.jpg",
-    description: "Life updates, reflections, and the random thoughts I cannot stop thinking about. The unfiltered version of me.",
+    description: "A section of personal stories & reflections. Stories about growing up, moving cities, friendships, experiences and life. The random thoughts I cannot stop thinking about.",
     posts: [
       {
         slug: "journal-01",
@@ -292,7 +292,7 @@ export const BLOGS = [
   {
     section: "The Engineer",
     img: "/img/blog/engineer.jpg",
-    description: "Technical deep-dives, project breakdowns, and things I learned by breaking stuff.",
+    description: "A section about technology and building.Technical deep-dives, project breakdowns, and things I learned by experimenting with stuff.",
     posts: [
       {
         slug: "engineer-01",
@@ -310,7 +310,7 @@ export const BLOGS = [
   {
     section: "The Pursuit",
     img: "/img/blog/pursuit.jpg",
-    description: "Career, growth, and the honest account of trying to figure it all out.",
+    description: "A section about my growth and philosophy. Ambition, discipline, curiosity, fitness, learning, becoming better and the honest account of trying to figure it all out.",
     posts: [
       {
         slug: "pursuit-01",
@@ -328,7 +328,7 @@ export const BLOGS = [
   {
     section: "The Curiosity Project",
     img: "/img/blog/curiosity.jpg",
-    description: "The rabbit holes I fell into and could not stop. Everything that makes me go — wait, really?",
+    description: "A section to document an ongoing experiment of mine in learning. An attempt to explore different disciplines, acquire new skills, build things, challenge assumptions and document the process along the way.",
     posts: [
       {
         slug: "curiosity-01",

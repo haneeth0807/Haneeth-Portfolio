@@ -188,10 +188,10 @@ export default function Blog() {
         <PageTitle testId="blog-title" lines={["Writing is thinking.", "Out loud."]} />
         <Reveal delay={1} className="mt-10 max-w-3xl mx-auto space-y-4 text-lg md:text-xl text-ink leading-relaxed">
           <p>
-            I think better when I write. These are the things I could not stop thinking about — the technical rabbit holes, the career moments, the random ideas that turned into something, and the journal entries I decided to make public.
+            If you have made it to this page then I believe you had read through atleast a bit of the rest of my portfolio. You also would have figured out by now that I am somewhat of a chatterbox when it comes to writing. Hence, Here I am. The overarching Idea is this - a blog that documents how I see the world, how I learn, what I build, and the experiences that have shaped me. 
           </p>
           <p className="text-dim">
-            Pick a section below and open any post. I will keep adding to these over time.
+            Instead of a random clutter, I decided I would cluster my blogs into 4 main categories. Pick a section below and open any post. I will keep adding to these over time.
           </p>
         </Reveal>
       </section>
