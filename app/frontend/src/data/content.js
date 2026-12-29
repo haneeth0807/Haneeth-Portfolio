@@ -300,18 +300,11 @@ export const STATS = [
 
 export const EXPERIENCE = [
   {
-    role: "Content Creation Intern",
-    org: "Internloom",
-    date: "Nov 2024 - Feb 2025",
-    desc: "Helped a startup grow smarter. From how they priced themselves to how they showed up online.",
-    tags: ["Content storytelling", "Brand communication", "Strategic thinking"],
-  },
-  {
-    role: "Project Intern",
-    org: "IEEE CS Bengaluru",
-    date: "Apr 2025 - Nov 2025",
-    desc: "Worked on creating a system that interprets visual and emotional cues from video scenes and maps them to musical attributes for context-aware music recommendations.",
-    tags: ["Multi-modal data interpretation", "Creative experimentation", "Recommendation system design"],
+    role: "Data Science Intern",
+    org: "Archer IRM",
+    date: "Aug 2026 - Present",
+    desc: "Working as a part of the Archer Evolv product team and helping build new generation AI features through data experimentation and feature building.",
+    tags: ["Data experimentation", "Applied machine learning", "Feature engineering"],
   },
   {
     role: "Intern",
@@ -321,11 +314,18 @@ export const EXPERIENCE = [
     tags: ["User Management", "Access Control", "Authorization & Permissions"],
   },
   {
-    role: "Data Science Intern",
-    org: "Archer IRM",
-    date: "Aug 2026 - Present",
-    desc: "Working as a part of the Archer Evolv product team and helping build new generation AI features through data experimentation and feature building.",
-    tags: ["Data experimentation", "Applied machine learning", "Feature engineering"],
+    role: "Project Intern",
+    org: "IEEE CS Bengaluru",
+    date: "Apr 2025 - Nov 2025",
+    desc: "Worked on creating a system that interprets visual and emotional cues from video scenes and maps them to musical attributes for context-aware music recommendations.",
+    tags: ["Multi-modal data interpretation", "Creative experimentation", "Recommendation system design"],
+  },
+  {
+    role: "Content Creation Intern",
+    org: "Internloom",
+    date: "Nov 2024 - Feb 2025",
+    desc: "Helped a startup grow smarter. From how they priced themselves to how they showed up online.",
+    tags: ["Content storytelling", "Brand communication", "Strategic thinking"],
   },
 ];
 
