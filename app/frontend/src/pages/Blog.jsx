@@ -108,26 +108,26 @@ const Section = ({ section, description, posts, img, index, onOpen }) => {
             style={{ background: "radial-gradient(600px circle at 20% 50%, rgb(var(--c-accent) / 0.07), transparent 60%)" }}
           />
 
-          {/* Text content */}
-          <div className="relative z-10 flex items-center justify-between gap-6 px-7 md:px-10 py-8">
-            <div className="flex items-start gap-5">
-              <span className="font-mono text-[11px] tracking-[0.2em] uppercase text-accent/60 mt-1.5 shrink-0">
-                {String(index + 1).padStart(2, "0")}
-              </span>
-              <div>
-                <h2 className="font-display font-bold text-2xl md:text-3xl text-fg group-hover:text-accent transition-colors duration-300 leading-tight">
-                  {section}
-                </h2>
-                <p className="mt-2 text-dim text-base max-w-lg leading-relaxed">{description}</p>
+          {/* Text content — all on the left, safe from the image */}
+          <div className="relative z-10 flex items-start gap-5 px-7 md:px-10 py-8 max-w-[58%]">
+            <span className="font-mono text-[11px] tracking-[0.2em] uppercase text-accent/60 mt-1.5 shrink-0">
+              {String(index + 1).padStart(2, "0")}
+            </span>
+            <div>
+              <h2 className="font-display font-bold text-2xl md:text-3xl text-fg group-hover:text-accent transition-colors duration-300 leading-tight">
+                {section}
+              </h2>
+              <p className="mt-2 text-dim text-base leading-relaxed">{description}</p>
+              <div className="mt-4 flex items-center gap-2 text-dim">
+                <span className="font-mono text-xs">
+                  {posts.length} {posts.length === 1 ? "post" : "posts"}
+                </span>
+                <span className="text-dim/40">·</span>
+                <span className="font-mono text-xs">{open ? "collapse" : "expand"}</span>
+                <motion.div animate={{ rotate: open ? 180 : 0 }} transition={{ duration: 0.3, ease: EASE }}>
+                  <ChevronDown className="w-4 h-4" />
+                </motion.div>
               </div>
-            </div>
-            <div className="flex items-center gap-3 shrink-0">
-              <span className="font-mono text-xs text-dim whitespace-nowrap">
-                {posts.length} {posts.length === 1 ? "post" : "posts"}
-              </span>
-              <motion.div animate={{ rotate: open ? 180 : 0 }} transition={{ duration: 0.3, ease: EASE }}>
-                <ChevronDown className="w-5 h-5 text-dim" />
-              </motion.div>
             </div>
           </div>
         </button>
