@@ -189,6 +189,42 @@ class ContactOut(BaseModel):
 # ---------- Routes ----------
 _rate: dict[str, list[float]] = {}
 _gh_cache: dict = {"ts": 0, "data": None}
+_views_cache: dict = {"ts": 0, "data": None}
+
+
+@api_router.get("/blog/views")
+async def get_blog_views():
+    """Return a slug→viewCount map for all blog posts."""
+    if db is None:
+        return {}
+    # Cache for 60 s to avoid hammering the DB on every page load
+    if _views_cache["data"] and time.time() - _views_cache["ts"] < 60:
+        return _views_cache["data"]
+    try:
+        docs = await db.blog_views.find({}, {"_id": 0, "slug": 1, "views": 1}).to_list(length=500)
+        data = {d["slug"]: d["views"] for d in docs}
+        _views_cache.update(ts=time.time(), data=data)
+        return data
+    except Exception as e:
+        logger.error(f"blog views fetch failed: {e}")
+        return {}
+
+
+@api_router.post("/blog/view/{slug}")
+async def record_blog_view(slug: str):
+    """Increment view count for a blog post and return the new total."""
+    if db is None:
+        return {"slug": slug, "views": 0}
+    try:
+        await db.blog_views.update_one({"slug": slug}, {"$inc": {"views": 1}}, upsert=True)
+        doc = await db.blog_views.find_one({"slug": slug}, {"_id": 0, "views": 1})
+        count = doc["views"] if doc else 1
+        # Invalidate cache so next GET sees fresh data
+        _views_cache["data"] = None
+        return {"slug": slug, "views": count}
+    except Exception as e:
+        logger.error(f"blog view record failed: {e}")
+        return {"slug": slug, "views": 0}
 
 
 @api_router.get("/")

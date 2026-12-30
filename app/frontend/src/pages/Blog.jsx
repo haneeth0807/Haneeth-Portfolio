@@ -1,10 +1,12 @@
 import { createPortal } from "react-dom";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { ChevronDown, X, Clock, Calendar, ArrowUpRight } from "lucide-react";
+import { ChevronDown, X, Clock, Calendar, ArrowUpRight, Eye } from "lucide-react";
+import axios from "axios";
 import { Page } from "@/components/Page";
 import { PageTitle, Reveal, EASE } from "@/components/motion";
 import { GlowCard, Eyebrow } from "@/components/ui-kit";
+import { API } from "@/lib/lenis";
 import { BLOGS } from "@/data/content";
 
 // ─── Blog overlay ────────────────────────────────────────────────────────────
@@ -36,9 +38,12 @@ const BlogOverlay = ({ post, section, onClose }) => {
             <div>
               <Eyebrow className="mb-2">{section}</Eyebrow>
               <h2 className="font-display font-bold text-2xl md:text-3xl text-fg leading-snug">{post.title}</h2>
-              <div className="mt-3 flex items-center gap-4 text-dim text-sm font-mono">
+              <div className="mt-3 flex items-center gap-4 text-dim text-sm font-mono flex-wrap">
                 <span className="flex items-center gap-1.5"><Calendar className="w-3.5 h-3.5" />{post.date}</span>
                 <span className="flex items-center gap-1.5"><Clock className="w-3.5 h-3.5" />{post.readTime} read</span>
+                {post._views > 0 && (
+                  <span className="flex items-center gap-1.5"><Eye className="w-3.5 h-3.5" />{post._views} views</span>
+                )}
               </div>
             </div>
             <button
@@ -183,9 +188,17 @@ const Section = ({ section, description, posts, img, index, onOpen }) => {
                       </div>
 
                       {/* Footer */}
-                      <div className="flex items-center gap-1.5 pt-1 border-t border-line/20">
-                        <Clock className="w-3 h-3 text-dim/50" />
-                        <span className="font-mono text-[10px] text-dim/60">{post.readTime} read</span>
+                      <div className="flex items-center justify-between pt-1 border-t border-line/20">
+                        <div className="flex items-center gap-1.5">
+                          <Clock className="w-3 h-3 text-dim/50" />
+                          <span className="font-mono text-[10px] text-dim/60">{post.readTime} read</span>
+                        </div>
+                        {post._views > 0 && (
+                          <div className="flex items-center gap-1">
+                            <Eye className="w-3 h-3 text-dim/50" />
+                            <span className="font-mono text-[10px] text-dim/60">{post._views}</span>
+                          </div>
+                        )}
                       </div>
                     </motion.button>
                   ))}
@@ -201,11 +214,39 @@ const Section = ({ section, description, posts, img, index, onOpen }) => {
 
 // ─── Page ────────────────────────────────────────────────────────────────────
 
+const LS_KEY = (slug) => `blog_viewed_${slug}`;
+
 export default function Blog() {
   const [activePost, setActivePost] = useState(null);
   const [activeSection, setActiveSection] = useState("");
+  const [views, setViews] = useState({});
 
-  const openPost = (post, section) => { setActivePost(post); setActiveSection(section); };
+  // Fetch all view counts once on mount
+  useEffect(() => {
+    axios.get(`${API}/blog/views`).then((r) => setViews(r.data)).catch(() => {});
+  }, []);
+
+  // Inject live _views into each post object for the cards / overlay
+  const blogsWithViews = BLOGS.map((b) => ({
+    ...b,
+    posts: b.posts.map((p) => ({ ...p, _views: views[p.slug] || 0 })),
+  }));
+
+  const openPost = (post, section) => {
+    const withViews = { ...post, _views: views[post.slug] || 0 };
+    setActivePost(withViews);
+    setActiveSection(section);
+    // Increment only once per browser session per slug
+    if (!localStorage.getItem(LS_KEY(post.slug))) {
+      axios.post(`${API}/blog/view/${post.slug}`)
+        .then((r) => {
+          localStorage.setItem(LS_KEY(post.slug), "1");
+          setViews((v) => ({ ...v, [post.slug]: r.data.views }));
+          setActivePost((p) => p ? { ...p, _views: r.data.views } : p);
+        })
+        .catch(() => {});
+    }
+  };
   const closePost = () => { setActivePost(null); setActiveSection(""); };
 
   return (
@@ -223,7 +264,7 @@ export default function Blog() {
       </section>
 
       <section className="container-x mt-20 max-w-4xl mx-auto space-y-4">
-        {BLOGS.map((b, i) => (
+        {blogsWithViews.map((b, i) => (
           <Section
             key={b.section}
             index={i}
