@@ -1,7 +1,7 @@
 import { createPortal } from "react-dom";
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { ChevronDown, X, Clock, Calendar } from "lucide-react";
+import { ChevronDown, X, Clock, Calendar, ArrowUpRight } from "lucide-react";
 import { Page } from "@/components/Page";
 import { PageTitle, Reveal, EASE } from "@/components/motion";
 import { GlowCard, Eyebrow } from "@/components/ui-kit";
@@ -132,7 +132,7 @@ const Section = ({ section, description, posts, img, index, onOpen }) => {
           </div>
         </button>
 
-        {/* ── Expandable post list ── */}
+        {/* ── Expandable newspaper-card grid ── */}
         <AnimatePresence initial={false}>
           {open && (
             <motion.div
@@ -142,28 +142,54 @@ const Section = ({ section, description, posts, img, index, onOpen }) => {
               transition={{ duration: 0.35, ease: EASE }}
               style={{ overflow: "hidden" }}
             >
-              <div className="border-t border-line/30 divide-y divide-line/20">
-                {posts.map((post) => (
-                  <motion.button
-                    key={post.slug}
-                    type="button"
-                    onClick={() => onOpen(post, section)}
-                    whileHover={{ x: 6 }}
-                    transition={{ duration: 0.2 }}
-                    className="w-full text-left px-7 md:px-10 py-5 group flex items-start justify-between gap-6 hover:bg-card/30 transition-colors duration-300"
-                  >
-                    <div className="flex-1 min-w-0">
-                      <p className="text-fg font-semibold group-hover:text-accent transition-colors duration-300 leading-snug">
-                        {post.title}
-                      </p>
-                      <p className="mt-1 text-dim text-[15px] leading-relaxed line-clamp-2">{post.excerpt}</p>
-                    </div>
-                    <div className="shrink-0 text-right">
-                      <p className="font-mono text-xs text-dim whitespace-nowrap">{post.date}</p>
-                      <p className="font-mono text-xs text-dim/60 mt-0.5 whitespace-nowrap">{post.readTime} read</p>
-                    </div>
-                  </motion.button>
-                ))}
+              <div className="border-t border-line/30 p-6 md:p-7">
+                <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
+                  {posts.map((post, j) => (
+                    <motion.button
+                      key={post.slug}
+                      type="button"
+                      onClick={() => onOpen(post, section)}
+                      initial={{ opacity: 0, y: 16 }}
+                      animate={{ opacity: 1, y: 0 }}
+                      transition={{ duration: 0.35, ease: EASE, delay: j * 0.06 }}
+                      whileHover={{ y: -4 }}
+                      className="text-left border border-line/40 rounded-xl p-5 group hover:border-accent/60 transition-colors duration-300 bg-pill/20 hover:bg-card/50 flex flex-col gap-3"
+                      style={{ minHeight: "220px" }}
+                    >
+                      {/* Byline */}
+                      <div className="flex items-center justify-between gap-2">
+                        <span className="font-mono text-[10px] uppercase tracking-[0.18em] text-accent/70">{post.date}</span>
+                        <ArrowUpRight className="w-3.5 h-3.5 text-dim/40 group-hover:text-accent transition-colors duration-300 shrink-0" />
+                      </div>
+
+                      {/* Headline */}
+                      <div>
+                        <div className="h-px w-full bg-line/40 mb-3" />
+                        <h3 className="font-display font-bold text-base md:text-lg text-fg group-hover:text-accent transition-colors duration-300 leading-snug">
+                          {post.title}
+                        </h3>
+                      </div>
+
+                      {/* Excerpt */}
+                      <p className="text-dim text-[13px] leading-relaxed line-clamp-3 flex-1">{post.excerpt}</p>
+
+                      {/* Decorative paragraph lines — newspaper body-text feel */}
+                      <div className="space-y-1.5 mt-auto">
+                        <div className="h-[5px] rounded-full bg-fg/8 w-full" />
+                        <div className="h-[5px] rounded-full bg-fg/8 w-10/12" />
+                        <div className="h-[5px] rounded-full bg-fg/8 w-full" />
+                        <div className="h-[5px] rounded-full bg-fg/8 w-8/12" />
+                        <div className="h-[5px] rounded-full bg-fg/8 w-11/12" />
+                      </div>
+
+                      {/* Footer */}
+                      <div className="flex items-center gap-1.5 pt-1 border-t border-line/20">
+                        <Clock className="w-3 h-3 text-dim/50" />
+                        <span className="font-mono text-[10px] text-dim/60">{post.readTime} read</span>
+                      </div>
+                    </motion.button>
+                  ))}
+                </div>
               </div>
             </motion.div>
           )}
