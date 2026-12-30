@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
-import { Sparkles, Radio, MapPin, ArrowUpRight } from "lucide-react";
+import { Sparkles, NotebookPen, MapPin, ArrowUpRight } from "lucide-react";
 import { Reveal } from "@/components/motion";
 import { GlowCard, Eyebrow } from "@/components/ui-kit";
 
@@ -41,14 +41,14 @@ export const Bento = () => (
           <p className="mt-2 text-dim">Probably coding. Or learning the most random stuff.</p>
         </div>
       </Tile>
-      <Tile icon={Radio} label="On air" testId="bento-podcast" delay={0.2}>
-        <div className="flex items-end gap-1 h-10" aria-hidden>
-          {[0, 0.2, 0.4, 0.1, 0.3, 0.5, 0.15].map((d, i) => (
-            <span key={i} className="eq-bar w-2 h-full rounded-full bg-accent" style={{ animationDelay: `${d}s` }} />
+      <Tile icon={NotebookPen} label="On paper" testId="bento-podcast" delay={0.2}>
+        <div className="flex flex-col justify-center gap-2 h-10" aria-hidden>
+          {[0, 0.15, 0.3, 0.45].map((d, i) => (
+            <span key={i} className="eq-bar h-1.5 rounded-full bg-accent" style={{ animationDelay: `${d}s`, width: ["85%","60%","75%","50%"][i] }} />
           ))}
         </div>
         <Link to="/blog" data-testid="bento-blog-link" className="group flex items-center justify-between text-fg">
-          <span className="font-display font-bold text-2xl leading-tight">My podcast &amp; blog</span>
+          <span className="font-display font-bold text-2xl leading-tight">Checkout my blog!</span>
           <ArrowUpRight className="w-6 h-6 transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1" />
         </Link>
       </Tile>
